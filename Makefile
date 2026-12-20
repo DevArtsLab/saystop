@@ -3,7 +3,9 @@ BUILD := build
 MINOS := 12.0
 BIN := $(BUILD)/saystop
 
-.PHONY: all clean install uninstall release
+.PHONY: check all clean install uninstall release
+
+check: all
 
 all: $(BIN)
 
